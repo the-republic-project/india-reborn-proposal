@@ -1,0 +1,266 @@
+# India Reborn — Bibliography
+#
+# Single source of truth for citations referenced in proposal/en/**/*.md.
+# Inline syntax: [@cite_<id>] or [@cite_<id>, p. 142]
+# Validator (tools/validate.ts) asserts each inline key resolves here.
+
+# ── Cases ────────────────────────────────────────────────────────────────────
+
+- id: cite_kesavananda_1973
+  type: case
+  title: Kesavananda Bharati v. State of Kerala
+  citation: AIR 1973 SC 1461; (1973) 4 SCC 225
+  year: 1973
+  court: Supreme Court of India
+
+- id: cite_bommai_1994
+  type: case
+  title: S. R. Bommai v. Union of India
+  citation: (1994) 3 SCC 1
+  year: 1994
+  court: Supreme Court of India
+
+- id: cite_njac_2015
+  type: case
+  title: Supreme Court Advocates-on-Record Association v. Union of India (Fourth Judges Case)
+  citation: (2016) 5 SCC 1
+  year: 2015
+  court: Supreme Court of India
+
+- id: cite_kihoto_hollohan_1992
+  type: case
+  title: Kihoto Hollohan v. Zachillhu
+  citation: 1992 Supp (2) SCC 651
+  year: 1992
+  court: Supreme Court of India
+
+- id: cite_meghraj_kothari_1967
+  type: case
+  title: Meghraj Kothari v. Delimitation Commission
+  citation: AIR 1967 SC 669
+  year: 1967
+  court: Supreme Court of India
+
+# ── Constitutional amendments and statutes ───────────────────────────────────
+
+- id: cite_42nd_amendment_1976
+  type: amendment
+  title: Constitution (Forty-second Amendment) Act, 1976
+  year: 1976
+  jurisdiction: India
+
+- id: cite_84th_amendment_2001
+  type: amendment
+  title: Constitution (Eighty-fourth Amendment) Act, 2001
+  year: 2001
+  jurisdiction: India
+
+- id: cite_106th_amendment_2023
+  type: amendment
+  title: Constitution (One Hundred and Sixth Amendment) Act, 2023
+  short_title: Nari Shakti Vandan Adhiniyam
+  year: 2023
+  jurisdiction: India
+
+- id: cite_44th_amendment_1978
+  type: amendment
+  title: Constitution (Forty-fourth Amendment) Act, 1978
+  year: 1978
+  jurisdiction: India
+
+- id: cite_131st_amendment_bill_2026
+  type: amendment
+  title: Constitution (One Hundred and Thirty-first Amendment) Bill, 2026
+  status: defeated
+  year: 2026
+  date: 2026-04-17
+  jurisdiction: India
+  note: Defeated on the floor of the Lok Sabha, 17 April 2026 (298 of 352 required votes).
+
+- id: cite_official_languages_act_1963
+  type: statute
+  title: Official Languages Act, 1963
+  year: 1963
+  jurisdiction: India
+
+# ── Reports ──────────────────────────────────────────────────────────────────
+
+- id: cite_15th_finance_commission
+  type: report
+  org: Fifteenth Finance Commission of India
+  title: "Finance Commission in COVID Times: Report for 2021–26"
+  year: 2021
+
+- id: cite_nfhs_5_2021
+  type: report
+  org: International Institute for Population Sciences (IIPS) / UNFPA India
+  title: National Family Health Survey-5 (NFHS-5), India National Report
+  year: 2021
+
+- id: cite_un_population_2022
+  type: report
+  org: UN Department of Economic and Social Affairs, Population Division
+  title: World Population Prospects 2022
+  year: 2022
+
+- id: cite_idea_emergency_powers_2021
+  type: report
+  org: International IDEA
+  title: "Emergency Powers — Constitution-Building Primer 18"
+  year: 2021
+  url: https://www.idea.int
+
+- id: cite_pib_demography_2040
+  type: report
+  org: Press Information Bureau, Government of India
+  title: "India's Demography at 2040: Planning Public Good Provision for the 21st Century"
+  year: 2020
+  url: https://pib.gov.in
+
+# ── Web / news / analysis ────────────────────────────────────────────────────
+
+- id: cite_emergency_proclamation_1975
+  type: web
+  title: Proclamation of Emergency, 25 June 1975
+  date: 1975-06-25
+  publisher: Government of India
+
+- id: cite_stalin_namakkal_2026
+  type: web
+  title: M. K. Stalin publicly burns the 131st Amendment Bill in Namakkal
+  date: 2026-04-16
+  publisher: News reports
+
+- id: cite_belgium_541_days
+  type: web
+  title: Belgium 541-day government formation crisis, 2010–2011
+  date: 2010-06-01
+  publisher: Reuters / BBC
+
+- id: cite_prs_131st_amendment
+  type: web
+  title: The Constitution (131st Amendment) Bill, 2026 — Complete Analysis
+  publisher: PRS India
+  date: 2026-04-18
+  url: https://prsindia.org/billtrack/the-constitution-131st-amendment-bill-2026
+
+- id: cite_prs_delimitation_bill
+  type: web
+  title: The Delimitation Bill, 2026 — Full Bill Summary and Analysis
+  publisher: PRS India
+  date: 2026-04-18
+  url: https://prsindia.org/billtrack/the-delimitation-bill-2026
+
+- id: cite_livelaw_131st_defeat
+  type: web
+  title: Lok Sabha Rejects Constitution (131st) Amendment Bill 2026
+  publisher: LiveLaw
+  date: 2026-04-17
+  url: https://www.livelaw.in
+
+- id: cite_barandbench_delimitation
+  type: web
+  title: "A Delimitation Without Discipline: What the Failure of the 131st Amendment Reveals About Constitutional Control"
+  publisher: Bar and Bench
+  date: 2026-04-18
+  url: https://www.barandbench.com
+
+- id: cite_pib_amitshah_address
+  type: web
+  title: "Home Minister Amit Shah's Lok Sabha Address on Delimitation Bills (PRID=2252748, 2253186)"
+  publisher: Press Information Bureau, Government of India
+  date: 2026-04-17
+  url: https://pib.gov.in
+
+- id: cite_data_for_india_fertility
+  type: web
+  title: "Fertility in India — State-wise TFR Analysis"
+  publisher: Data for India
+  date: 2025-12-01
+  url: https://www.dataforindia.com/fertility/
+
+- id: cite_casi_demographic_part1
+  type: web
+  title: "India's Demographic Dilemmas: Part I — Six Major Milestones"
+  authors: ["Rukmini, S."]
+  publisher: Center for the Advanced Study of India (CASI), University of Pennsylvania
+  date: 2025-01-01
+  url: https://casi.sas.upenn.edu
+
+- id: cite_casi_demographic_part2
+  type: web
+  title: "India's Demographic Dilemmas: Part II — Falling Fertility and the Future of Indian Society"
+  authors: ["Rukmini, S."]
+  publisher: Center for the Advanced Study of India (CASI), University of Pennsylvania
+  date: 2025-01-01
+  url: https://casi.sas.upenn.edu
+
+- id: cite_lowy_population_paradox
+  type: web
+  title: "The Population Paradox in India"
+  publisher: Lowy Institute
+  date: 2024-01-01
+  url: https://www.lowyinstitute.org
+
+- id: cite_orf_age_before_rich
+  type: web
+  title: "India Could Age Before It Becomes Rich: From Demographic Dividend to Productivity Dividend"
+  publisher: ORF Online
+  date: 2026-03-01
+  url: https://www.orfonline.org
+
+- id: cite_orf_rajya_sabha_federal
+  type: web
+  title: "Re-thinking the Role of the Rajya Sabha in India's Federal Democracy"
+  authors: ["Sahoo, N.", "Ghosh, A. K."]
+  publisher: ORF Occasional Paper
+  date: 2025-03-01
+  url: https://www.orfonline.org
+
+- id: cite_carnegie_representation_crisis
+  type: web
+  title: "India's Emerging Crisis of Representation"
+  authors: ["Vaishnav, Milan"]
+  publisher: Carnegie Endowment for International Peace, South Asia Program
+  date: 2019-03-01
+  url: https://carnegieendowment.org
+
+- id: cite_indconlawphil_rs_not_federal
+  type: web
+  title: "Thinking Through Delimitation Part III: The Rajya Sabha Is Not Federal"
+  publisher: Indian Constitutional Law and Philosophy
+  date: 2025-01-01
+  url: https://indconlawphil.wordpress.com
+
+- id: cite_scobserver_njac_struck_down
+  type: web
+  title: "Why Did the SC Strike Down the NJAC Act in 2015?"
+  publisher: Supreme Court Observer
+  date: 2025-04-01
+  url: https://www.scobserver.in
+
+- id: cite_focusswiss_magic_formula
+  type: web
+  title: "The Swiss Federal Council Model: Conciliation Government and Power Distribution"
+  publisher: FocusSwiss
+  date: 2025-12-01
+  url: https://www.focusswiss.com
+
+- id: cite_linder_swiss_democracy_2021
+  type: book
+  authors: ["Linder, Wolf", "Mueller, Sean"]
+  title: "Swiss Democracy: Possible Solutions to Conflict in Multicultural Societies"
+  edition: 4
+  publisher: Palgrave Macmillan
+  year: 2021
+  url: https://library.oapen.org
+
+- id: cite_oxford_dynamic_democracies_2022
+  type: paper
+  authors: ["Landau, David"]
+  title: "Constitutional Design for Dynamic Democracies: A Framework for Analysis"
+  journal: International Journal of Constitutional Law
+  volume: 20
+  issue: 2
+  year: 2022
+  url: https://academic.oup.com/icon
